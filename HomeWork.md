@@ -70,7 +70,8 @@ Welcome to the szamitogep_biztonsag-barmilehet wiki!
           * Jogosultság szint emelése
               * Felhasználóról, adminisztrátorrá
 * c. Szükséges biztonsági követelmények
-3. Architectúrális tervek
+3. Tesztelési tervek
+4. Architectúrális tervek
 
 
 # 2. Követelmények

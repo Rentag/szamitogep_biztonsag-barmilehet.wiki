@@ -70,7 +70,14 @@ Welcome to the szamitogep_biztonsag-barmilehet wiki!
           * Jogosultság szint emelése
               * Felhasználóról, adminisztrátorrá
 * c. Szükséges biztonsági követelmények
+
 3. Tesztelési tervek
+* Natív komponens
+* Funkcionális tesztek
+* Penetration teszt
+* Manuális kód felülvizsgálat
+    * Kritikus komponensekre figyelve
+
 4. Architectúrális tervek
 * Usecase
 * A rendszer struktúrája

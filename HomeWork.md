@@ -72,6 +72,10 @@ Welcome to the szamitogep_biztonsag-barmilehet wiki!
 * c. Szükséges biztonsági követelmények
 3. Tesztelési tervek
 4. Architectúrális tervek
+* Usecase
+* A rendszer struktúrája
+* Adatfolyam diagram
+* A rendszer viselkedése
 
 
 # 2. Követelmények
@@ -221,8 +225,13 @@ A webshop funkcionalitásából eredően az alkalmazás biztonsági követelmén
 
 # 4. Architectúrális tervek
 
+**4.1 Usecase**
 
-**4.1 A rendszer struktúrája**
+![usecase diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/usecase.png)
+
+**4.2 A rendszer struktúrája**
+
+![component diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/komponens.png)
 
 * Felhasználó kezelő: Ez a komponens felelős az új felhasználók regisztrálásáért, valamint a már regisztrált felhasználók ki- és bejelentekeztetéséért.
 * CAFF kezelő: A CAFF fájlokkal és a hozzájuk tartozó műveletek feldolgozásáért felel. A bejelentkezett felhasználóknak lehetősége van CAFF fájlok keresésére, feltöltésére, törlésére, valamint megjegyzések írására. CAFF fájl módosítására azonban csak admin felhasználóknak nyújt lehetőséget.
@@ -232,13 +241,22 @@ A webshop funkcionalitásából eredően az alkalmazás biztonsági követelmén
 * Napló: A rendszerben végrehajtott műveleteket és azok időpontjait tárolja.
 * Adatbázis: Az entitásokat egy adatbázis modell (DbContext) felügyeli, amelyben eltároljuk az adatbázis táblákat (DbSet)
 
-**3.2 A rendszer viselkedése**
+**4.3 Adatfolyam diagram**
 
-A rendszer viselkedését szekvencia diagramok mutatják be.
+![Dataflow diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/Adatfolyam%20diagram.png)
 
+**4.4 A rendszer viselkedése**
 
+A rendszer viselkedését az alábbi szekvencia diagramok mutatják be:
 
+![login sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/login.png)
 
+![createCAFF sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/letrehoz.png)
 
+![updateCAFF sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/modosit.png)
 
+![comment sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/megjegyzes.png)
 
+![buying sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/vasarol.png)
+
+![delete sequence diagram](https://github.com/Rentag/szamitogep_biztonsag-barmilehet/blob/master/doc/torol.png)
